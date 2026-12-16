@@ -1,18 +1,18 @@
-"""A cat's middle-of-the-night text, quality-control version.
+"""A cat's middle-of-the-night text, champion version.
 
-Premise cluster: the bowl audit with arithmetic. The cat has
-counted every piece of kibble, found the defective minority,
-eaten around them as evidence, and files the finding as a
-quality-control complaint the owner is expected to fix. The two
-numbers imply the whole night was spent auditing dinner piece
-by piece, which is exactly the labor the complaint rests on.
+Premise cluster: the bowl audit as a loan. Dinner arrived late
+by a counted number of minutes, so the cat applies interest to
+the debt and itemizes the repayment as dinner plus exactly one
+apology shrimp, a settlement no owner can argue with. The legal
+parenthetical around the one makes the shrimp read like a line
+item in a contract the owner has already signed by being late.
 """
 
 import os
 
 ENTRY = (
-    "counted the kibble: 214 pieces, 3 are the wrong shape. i've "
-    "eaten around them. fix your quality control."
+    "dinner was 12 minutes late so i've added interest. you now "
+    "owe me dinner plus one (1) apology shrimp."
 )
 
 
