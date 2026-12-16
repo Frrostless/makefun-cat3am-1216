@@ -1,18 +1,18 @@
-"""A cat's middle-of-the-night text, signed-work version.
+"""A cat's middle-of-the-night text, quality-control version.
 
-Premise cluster: the confession with evidence. The cat admits
-to one scratch, then to all of them, and the tag reframes years
-of damage as an artist signing finished work, so the confession
-ends as a claim of authorship rather than an apology. The count
-does the escalation: one scratch is an accident, forty-one is a
-body of work with a signature on every piece.
+Premise cluster: the bowl audit with arithmetic. The cat has
+counted every piece of kibble, found the defective minority,
+eaten around them as evidence, and files the finding as a
+quality-control complaint the owner is expected to fix. The two
+numbers imply the whole night was spent auditing dinner piece
+by piece, which is exactly the labor the complaint rests on.
 """
 
 import os
 
 ENTRY = (
-    "the scratch on the couch is mine. the other 40 are also mine. "
-    "i've been signing my work for years."
+    "counted the kibble: 214 pieces, 3 are the wrong shape. i've "
+    "eaten around them. fix your quality control."
 )
 
 
