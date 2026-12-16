@@ -1,18 +1,14 @@
-"""A cat's middle-of-the-night text, champion version.
+"""A cat's middle-of-the-night text, final-window version.
 
-Premise cluster: the bowl audit as a loan. Dinner arrived late
-by a counted number of minutes, so the cat applies interest to
-the debt and itemizes the repayment as dinner plus exactly one
-apology shrimp, a settlement no owner can argue with. The legal
-parenthetical around the one makes the shrimp read like a line
-item in a contract the owner has already signed by being late.
+Premise cluster: the red dot incident report. The cat has secured
+the hallway and demands tuna, no questions asked.
 """
 
 import os
 
 ENTRY = (
-    "dinner was 12 minutes late so i've added interest. you now "
-    "owe me dinner plus one (1) apology shrimp."
+    "it's 3am. the red dot was here. i have secured the hallway. "
+    "bring tuna and do not ask questions."
 )
 
 
