@@ -1,18 +1,18 @@
-"""A cat's middle-of-the-night text, procurement-audit version.
+"""A cat's middle-of-the-night text, incident-log version.
 
-Premise cluster: the cat audits the owner's spending. Two prices
-that can be checked against each other, the cat's own sleeping
-habits as the evidence, and a meeting request as the tag, so the
-text reads like a household expense review filed at night. The
-expensive item is the one in use and the cheap one is ignored,
-which is the whole audit finding in a single comparison.
+Premise cluster: the night patrol report. The cat files its
+findings as a counted log, each threat downgraded by the
+parenthetical that explains it, and the final count is the
+thanks it has not received, which turns the report into a bill.
+The three counts descend in seriousness and ascend in grievance,
+so the smallest number carries the largest complaint.
 """
 
 import os
 
 ENTRY = (
-    "quick audit: you bought a $900 couch i sleep on and a $40 bed "
-    "i don't. we need to talk about procurement."
+    "incident log: 1 ghost (curtain), 1 intruder (your reflection), "
+    "0 thanks received so far."
 )
 
 
